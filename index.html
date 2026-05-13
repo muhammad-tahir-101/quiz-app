@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knowledge Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Knowledge Quiz</h1>
+        
+        <!-- Start Screen -->
+        <div id="start-screen" class="screen">
+            <h4>Test your knowledge with 10 interesting questions!</h4>
+            <button id="start-btn" class="btn">Start Quiz</button>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="screen hidden">
+            <!-- Progress Bar -->
+            <div class="progress-container">
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+            <div class="question-info">
+                Question <span id="current-question">1</span>/10
+            </div>
+
+            <h2 id="question-text">Question will appear here...</h2>
+            
+            <div id="options" class="options"></div>
+
+            <div class="footer">
+                <button id="next-btn" class="btn hidden">Next Question</button>
+            </div>
+        </div>
+
+        <!-- Result Screen -->
+        <div id="result-screen" class="screen hidden">
+            <h2>Your Score</h2>
+            <div class="score-circle">
+                <span id="score">0</span>/<span id="total">10</span>
+            </div>
+            <p id="feedback-message"></p>
+            
+            <div class="result-buttons">
+                <button id="restart-btn" class="btn">Restart Quiz</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
